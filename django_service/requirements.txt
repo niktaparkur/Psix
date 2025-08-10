@@ -1,0 +1,21 @@
+# Django & Celery
+Django
+celery[redis]
+django-celery-beat
+
+# Web Server & DB
+gunicorn
+mysqlclient
+whitenoise
+
+# Утилиты и работа с данными
+openpyxl
+pydantic
+python-dotenv
+redis[hiredis]
+requests
+scipy
+pyyaml
+
+# VK API
+vk_api
